@@ -12,12 +12,10 @@ const formAction = `https://formspree.io/f/${siteInfo.formspreeId}`;
 const address = fullAddress(siteInfo);
 const quote = QUOTES.tour;
 
+// Tours are only given in the morning, never past 9:00 AM.
 const tourTimes = [
-  'Morning (7:00 – 9:00 AM)',
-  'Mid-morning (9:00 – 11:00 AM)',
-  'Midday (11:00 AM – 1:00 PM)',
-  'Afternoon (1:00 – 4:00 PM)',
-  'Late afternoon (4:00 – 6:00 PM)',
+  '8:00 – 8:30 AM',
+  '8:30 – 9:00 AM',
   'I’m flexible',
 ];
 ---
